@@ -5,11 +5,11 @@ package org.example;
 public class Main {
     static void main() {
 
-    Rectangulo prueba = new Rectangulo(4,5,"Verde");
+    rectangulo prueba = new rectangulo(4,5,"Verde");
 
-    System.out.println("Nuestro rectangulo tiene de largo " + prueba.getlargo() + " de alto " + prueba.getAltura() + "y de color" + prueba.getColor());
+    System.out.println(prueba.toString());
     prueba.setColor("Azul");
-    System.out.println("Nuestro rectangulo tiene de largo " + prueba.getlargo() + " de alto " + prueba.getAltura() + "y de color" + prueba.getColor());
+    System.out.println(prueba.toString());
 
     }
 }
